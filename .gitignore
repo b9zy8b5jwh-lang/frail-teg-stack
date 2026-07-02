@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# FRAIL generated indexes and outputs
+index*/
+outputs/*.json
+outputs/*.jsonl
+
+# macOS
+.DS_Store
+
+# Local secrets
+.env
+*.key
+*.pem
+*token*
+*secret*
+
+# Temporary files
+*.tmp
+*.bak
